@@ -69,8 +69,6 @@ MNIST Handwritten Digits Dataset.
 MNIST-Handwritten-Digit-Classification/
 │
 ├── cnn.ipynb
-├── mnist_train.csv
-├── mnist_test.csv
 └── README.md
 ```
 
